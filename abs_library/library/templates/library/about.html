@@ -1,0 +1,102 @@
+{% extends 'library/base.html' %}
+
+{% block title %}About Us - ABS City Library{% endblock %}
+
+{% block content %}
+
+<!-- HEADER -->
+<section class="bg-library-blue py-16">
+    <div class="max-w-7xl mx-auto px-4 text-center">
+        <h1 class="text-4xl font-bold text-white">About Us</h1>
+        <p class="text-gray-200 mt-4">Learn more about ABS City Library</p>
+    </div>
+</section>
+
+<!-- ABOUT CONTENT -->
+<section class="py-20">
+    <div class="max-w-7xl mx-auto px-4">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+            <div>
+                <img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?ixlib=rb-1.2.1&auto=format&fit=crop&w=1000&q=80" 
+                     alt="About Library" class="rounded-xl shadow-2xl w-full">
+            </div>
+            <div>
+                <h2 class="text-3xl font-bold text-library-blue mb-6">ABS City Library</h2>
+                <p class="text-gray-600 mb-4">
+                    Welcome to ABS City Library - your premier destination for focused self-study. 
+                    We provide a peaceful, well-organized environment designed to help students 
+                    achieve their academic goals.
+                </p>
+                <p class="text-gray-600 mb-6">
+                    Our mission is to provide world-class study facilities at affordable prices. 
+                    With modern infrastructure, high-speed internet, and a quiet atmosphere, 
+                    we ensure every student gets the perfect study experience.
+                </p>
+                
+                <div class="space-y-4">
+                    <div class="flex items-center">
+                        <i class="fas fa-check-circle text-library-yellow text-xl mr-3"></i>
+                        <span class="text-gray-700">Experienced & Friendly Staff</span>
+                    </div>
+                    <div class="flex items-center">
+                        <i class="fas fa-check-circle text-library-yellow text-xl mr-3"></i>
+                        <span class="text-gray-700">Modern Infrastructure</span>
+                    </div>
+                    <div class="flex items-center">
+                        <i class="fas fa-check-circle text-library-yellow text-xl mr-3"></i>
+                        <span class="text-gray-700">Flexible Timing</span>
+                    </div>
+                    <div class="flex items-center">
+                        <i class="fas fa-check-circle text-library-yellow text-xl mr-3"></i>
+                        <span class="text-gray-700">Affordable Pricing</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section class="py-20 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-4">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl font-bold text-library-blue">Why Choose ABS Library?</h2>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+            <div class="text-center p-6">
+                <div class="w-20 h-20 bg-library-blue rounded-full flex items-center justify-center mx-auto mb-4">
+                    <i class="fas fa-clock text-white text-3xl"></i>
+                </div>
+                <h3 class="font-bold text-lg mb-2">Long Hours</h3>
+                <p class="text-gray-600">Open 7 AM to 10 PM for your convenience</p>
+            </div>
+            
+            <div class="text-center p-6">
+                <div class="w-20 h-20 bg-library-blue rounded-full flex items-center justify-center mx-auto mb-4">
+                    <i class="fas fa-user-tie text-white text-3xl"></i>
+                </div>
+                <h3 class="font-bold text-lg mb-2">Expert Staff</h3>
+                <p class="text-gray-600">Helpful and experienced team</p>
+            </div>
+            
+            <div class="text-center p-6">
+                <div class="w-20 h-20 bg-library-blue rounded-full flex items-center justify-center mx-auto mb-4">
+                    <i class="fas fa-map-marker-alt text-white text-3xl"></i>
+                </div>
+                <h3 class="font-bold text-lg mb-2">Multiple Branches</h3>
+                <p class="text-gray-600">3 convenient locations</p>
+            </div>
+            
+            <div class="text-center p-6">
+                <div class="w-20 h-20 bg-library-blue rounded-full flex items-center justify-center mx-auto mb-4">
+                    <i class="fas fa-star text-white text-3xl"></i>
+                </div>
+                <h3 class="font-bold text-lg mb-2">Best Quality</h3>
+                <p class="text-gray-600">Premium study experience</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+{% endblock %}

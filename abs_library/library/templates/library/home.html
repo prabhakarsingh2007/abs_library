@@ -1,0 +1,151 @@
+{% extends 'library/base.html' %}
+
+{% block title %}Home - ABS City Library{% endblock %}
+
+{% block content %}
+
+<!-- Hero Section -->
+<section class="relative bg-library-blue pt-16">
+    <div class="absolute inset-0 overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?ixlib=rb-1.2.1&auto=format&fit=crop&w=1950&q=80" 
+             alt="Library" class="w-full h-full object-cover opacity-20">
+    </div>
+    
+    <div class="relative max-w-7xl mx-auto px-4 py-24">
+        <div class="text-center">
+            <h1 class="text-4xl md:text-6xl font-bold text-white mb-6">
+                Welcome to <span class="text-library-yellow">ABS City Library</span>
+            </h1>
+            <p class="text-xl text-gray-200 mb-8 max-w-3xl mx-auto">
+                Your dream study destination. Modern infrastructure, peaceful environment, 
+                and comprehensive resources for academic excellence.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="{% url 'booking' %}" class="bg-library-yellow text-library-blue px-8 py-3 rounded-lg font-semibold text-lg hover:bg-yellow-400 transition shadow-lg">
+                    <i class="fas fa-calendar-plus mr-2"></i>Book Your Seat
+                </a>
+                <a href="{% url 'branches' %}" class="border-2 border-white text-white px-8 py-3 rounded-lg font-semibold text-lg hover:bg-white hover:text-library-blue transition">
+                    <i class="fas fa-map-marker-alt mr-2"></i>View Branches
+                </a>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Stats -->
+    <div class="bg-white/10 backdrop-blur-sm py-8">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                <div><div class="text-3xl font-bold text-library-yellow">500+</div><div class="text-gray-200">Study Seats</div></div>
+                <div><div class="text-3xl font-bold text-library-yellow">3</div><div class="text-gray-200">Branches</div></div>
+                <div><div class="text-3xl font-bold text-library-yellow">1000+</div><div class="text-gray-200">Students</div></div>
+                <div><div class="text-3xl font-bold text-library-yellow">24/7</div><div class="text-gray-200">Study Hours</div></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Facilities -->
+<section class="py-20 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-4">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl md:text-4xl font-bold text-library-blue mb-4">Our Facilities</h2>
+            <p class="text-gray-600">World-class amenities for better study experience</p>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="bg-white rounded-xl shadow-lg p-8 hover:-translate-y-1 transition">
+                <div class="w-16 h-16 bg-library-blue rounded-full flex items-center justify-center mb-6">
+                    <i class="fas fa-wifi text-white text-2xl"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-3">High-Speed WiFi</h3>
+                <p class="text-gray-600">Lightning fast internet for online research</p>
+            </div>
+            
+            <div class="bg-white rounded-xl shadow-lg p-8 hover:-translate-y-1 transition">
+                <div class="w-16 h-16 bg-library-blue rounded-full flex items-center justify-center mb-6">
+                    <i class="fas fa-solar-panel text-white text-2xl"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-3">Solar Power</h3>
+                <p class="text-gray-600">24/7 power backup</p>
+            </div>
+            
+            <div class="bg-white rounded-xl shadow-lg p-8 hover:-translate-y-1 transition">
+                <div class="w-16 h-16 bg-library-blue rounded-full flex items-center justify-center mb-6">
+                    <i class="fas fa-parking text-white text-2xl"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-3">Free Parking</h3>
+                <p class="text-gray-600">Spacious parking area</p>
+            </div>
+            
+            <div class="bg-white rounded-xl shadow-lg p-8 hover:-translate-y-1 transition">
+                <div class="w-16 h-16 bg-library-blue rounded-full flex items-center justify-center mb-6">
+                    <i class="fas fa-print text-white text-2xl"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-3">Printing</h3>
+                <p class="text-gray-600">Affordable printing services</p>
+            </div>
+            
+            <div class="bg-white rounded-xl shadow-lg p-8 hover:-translate-y-1 transition">
+                <div class="w-16 h-16 bg-library-blue rounded-full flex items-center justify-center mb-6">
+                    <i class="fas fa-mug-hot text-white text-2xl"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-3">Refreshments</h3>
+                <p class="text-gray-600">Tea, coffee and snacks</p>
+            </div>
+            
+            <div class="bg-white rounded-xl shadow-lg p-8 hover:-translate-y-1 transition">
+                <div class="w-16 h-16 bg-library-blue rounded-full flex items-center justify-center mb-6">
+                    <i class="fas fa-shield-alt text-white text-2xl"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-3">CCTV Security</h3>
+                <p class="text-gray-600">24/7 security monitoring</p>
+            </div>
+        </div>
+        
+        <div class="text-center mt-12">
+            <a href="{% url 'facilities' %}" class="text-library-blue font-semibold hover:underline">View All Facilities <i class="fas fa-arrow-right ml-2"></i></a>
+        </div>
+    </div>
+</section>
+
+<!-- Branches Preview -->
+<section class="py-20 bg-library-blue">
+    <div class="max-w-7xl mx-auto px-4">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">Our Branches</h2>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div class="bg-white rounded-xl overflow-hidden shadow-2xl">
+                <img src="https://images.unsplash.com/photo-1568667256549-094345857637?w=800" class="w-full h-64 object-cover">
+                <div class="p-8">
+                    <h3 class="text-2xl font-bold text-library-blue mb-2">Ursaline Convent Road</h3>
+                    <p class="text-gray-600 mb-4">Main branch with all facilities</p>
+                    <a href="{% url 'branches' %}" class="text-library-blue font-semibold">View Details →</a>
+                </div>
+            </div>
+            
+            <div class="bg-white rounded-xl overflow-hidden shadow-2xl">
+                <img src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=800" class="w-full h-64 object-cover">
+                <div class="p-8">
+                    <h3 class="text-2xl font-bold text-library-blue mb-2">Rambagh Chowk</h3>
+                    <p class="text-gray-600 mb-4">Second branch in the city</p>
+                    <a href="{% url 'branches' %}" class="text-library-blue font-semibold">View Details →</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA Section -->
+<section class="py-20 bg-yellow-400">
+    <div class="max-w-7xl mx-auto px-4 text-center">
+        <h2 class="text-3xl md:text-4xl font-bold text-library-blue mb-4">Ready to Start Studying?</h2>
+        <p class="text-xl text-gray-800 mb-8">Book your seat today and achieve your goals</p>
+        <a href="{% url 'booking' %}" class="inline-block bg-library-blue text-white px-8 py-3 rounded-lg font-semibold text-lg hover:bg-blue-800 transition">
+            <i class="fas fa-calendar-check mr-2"></i>Book Now
+        </a>
+    </div>
+</section>
+
+{% endblock %}
